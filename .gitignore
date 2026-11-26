@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# never commit source photos or cut-outs
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp

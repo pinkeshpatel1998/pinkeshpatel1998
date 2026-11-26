@@ -1,0 +1,19 @@
+{
+  "username": "pinkeshpatel1998",
+  "user": "pinkesh",
+  "host": "github",
+  "career_start": "2018-02-13",
+  "fields": [
+    ["Role", "Full-stack developer"],
+    ["Uptime", "{uptime}"],
+    ["Host", "localhost"],
+    ["Base", "Earth"],
+    ["Focus", "Web apps, dev tools & playful UIs"],
+    ["Stack", "Next.js · React · Tailwind · Supabase"],
+    ["Languages", "TypeScript · JavaScript · Python"],
+    ["Contact", "pinkesh-exe.vercel.app"]
+  ],
+  "stats_title": "GitHub Stats",
+  "show_palette": true,
+  "show_updated": true
+}

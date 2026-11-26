@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="503" viewBox="0 0 984 503" role="img" aria-labelledby="t d">
+<title id="t">pinkesh@github profile card</title>
+<desc id="d">Neofetch-style terminal card for pinkesh: an ASCII-art portrait (head and shoulders) next to profile details. Role: Full-stack developer; Uptime: 8 years, 9 months, 13 days; Host: localhost; Base: Earth; Focus: Web apps, dev tools &amp; playful UIs; Stack: Next.js · React · Tailwind · Supabase; Languages: TypeScript · JavaScript · Python; Contact: pinkesh-exe.vercel.app. GitHub stats: 7 public repos, 0 stars, – commits, 2 followers.</desc>
+<style>
+text{font-family:Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace;white-space:pre}
+.art{font-size:8px;fill:#424a53}
+.info{font-size:15px;fill:#1f2328}
+.key{fill:#953800;font-weight:bold}.val{fill:#0a3069}.dim{fill:#6e7781}.txt{fill:#1f2328}
+.bar{font-size:13px;fill:#6e7781}
+</style>
+<rect x="0.5" y="0.5" width="983" height="502" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<path d="M0.5 38V12.5A12 12 0 0 1 12.5 0.5H971.5A12 12 0 0 1 983.5 12.5V38Z" fill="#eaeef2" stroke="#d0d7de"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="19" r="6" fill="#febc2e"/>
+<circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text class="bar" x="492" y="23.5" text-anchor="middle">pinkesh@github: ~ $ neofetch</text>
+<g class="art">
+<text x="205.6" y="73.24" textLength="24" lengthAdjust="spacing">88&amp;&amp;#</text>
+<text x="181.6" y="81.24" textLength="62.4" lengthAdjust="spacing">&amp;BWWMWMMMMW&amp;#</text>
+<text x="172" y="89.24" textLength="81.6" lengthAdjust="spacing">MMMMMM#&amp;B%&amp;B8BWM&amp;</text>
+<text x="162.4" y="97.24" textLength="100.8" lengthAdjust="spacing">BM&amp;&amp;&amp;#&amp;MWOOO&amp;MW8BMMMM</text>
+<text x="157.6" y="105.24" textLength="115.2" lengthAdjust="spacing">MMOO8B%#OBBM&amp;MMMMMMMMMMW</text>
+<text x="152.8" y="113.24" textLength="124.8" lengthAdjust="spacing">MMB#OWMMWMBWMMMMMMMMMMMMMM</text>
+<text x="152.8" y="121.24" textLength="129.6" lengthAdjust="spacing">M&amp;8&amp;MMWMMMMMMMMB8#&amp;BMMMMMMM</text>
+<text x="148" y="129.24" textLength="144" lengthAdjust="spacing">W8%%&amp;WMMM&amp;8B&amp;%aoooooaO%8BMMMMB</text>
+<text x="143.2" y="137.24" textLength="148.8" lengthAdjust="spacing">MMM&amp;8%%%OaooccccccccoaaOO%8MMMM</text>
+<text x="143.2" y="145.24" textLength="153.6" lengthAdjust="spacing">MMMW&amp;Ooc=::====+ccccoaaOO%#&amp;MMMM</text>
+<text x="143.2" y="153.24" textLength="153.6" lengthAdjust="spacing">MMM&amp;Oo+::::++++++cccoaaOO###MMMM</text>
+<text x="143.2" y="161.24" textLength="153.6" lengthAdjust="spacing">MBBocc+====cccc++++ccoaO%#8#MMMM</text>
+<text x="143.2" y="169.24" textLength="153.6" lengthAdjust="spacing">BW#occ+=:-.-:cc+::+coOO%88#8&amp;MMM</text>
+<text x="143.2" y="177.24" textLength="153.6" lengthAdjust="spacing">&amp;MMoc=cccoooccccccaOWMB#%&amp;W&amp;8MMM</text>
+<text x="148" y="185.24" textLength="148.8" lengthAdjust="spacing">MWocccoaO%Oaacca%WW&amp;aoaO##88WMM</text>
+<text x="148" y="193.24" textLength="148.8" lengthAdjust="spacing">BWococoaOWBOc:.c#MWOc&amp;&amp;BMW8#&amp;MM</text>
+<text x="148" y="201.24" textLength="153.6" lengthAdjust="spacing">oBa+ca%oO%Oo=::cO&amp;#aooaO%%##8M8&amp;</text>
+<text x="148" y="209.24" textLength="153.6" lengthAdjust="spacing">a:a+==:=++=-:::cO&amp;#aoccccoO88BMW</text>
+<text x="148" y="217.24" textLength="153.6" lengthAdjust="spacing">o=ac=-.-::..=:-+o#8%occccaO8&amp;BMW</text>
+<text x="152.8" y="225.24" textLength="148.8" lengthAdjust="spacing">+co:-....::+c+c%MWMacccoO%#&amp;WWB</text>
+<text x="152.8" y="233.24" textLength="148.8" lengthAdjust="spacing">::a+:-..-=-:c+a&amp;MM8accoa%8&amp;B&amp;&amp;%</text>
+<text x="152.8" y="241.24" textLength="134.4" lengthAdjust="spacing">c:oc::----:cOaoc8MB#OaaO#&amp;WW</text>
+<text x="167.2" y="249.24" textLength="120" lengthAdjust="spacing">o+:::-o%aOOa%&amp;WMMMWO%8BaB</text>
+<text x="167.2" y="257.24" textLength="115.2" lengthAdjust="spacing">Oc=::=#&amp;Oc+occOB&amp;##%8&amp;&amp;%</text>
+<text x="172" y="265.24" textLength="105.6" lengthAdjust="spacing">oc+==c==+caaO8&amp;8&amp;#&amp;WBB</text>
+<text x="176.8" y="273.24" textLength="100.8" lengthAdjust="spacing">aocc+++caBMMB&amp;BBBWWWM</text>
+<text x="176.8" y="281.24" textLength="100.8" lengthAdjust="spacing">aoac+=:::+coaO8&amp;WWWWW</text>
+<text x="176.8" y="289.24" textLength="100.8" lengthAdjust="spacing">a=+oaocccoaa%MMMMMWBB</text>
+<text x="176.8" y="297.24" textLength="105.6" lengthAdjust="spacing">:=:+c#MMMMMMMMMMWWWBB#</text>
+<text x="167.2" y="305.24" textLength="124.8" lengthAdjust="spacing">#o::-::+coaO8WWWWBBBB&amp;B&amp;M&amp;</text>
+<text x="157.6" y="313.24" textLength="144" lengthAdjust="spacing">%OOc.O---::=+coO#88####8MOBMM&amp;</text>
+<text x="133.6" y="321.24" textLength="187.2" lengthAdjust="spacing">&amp;8OaaOOa+.8o-.--:=+oaOOOOOOO%8cWMMMMMW8</text>
+<text x="114.4" y="329.24" textLength="225.6" lengthAdjust="spacing">&amp;&amp;&amp;88OaaaaaO:.cBo=:--:=coaOOaaaaO+c&amp;MMMMMMMMMW&amp;</text>
+<text x="80.8" y="337.24" textLength="283.2" lengthAdjust="spacing">8&amp;&amp;##%OOoO8OaaaaaaO=.=MWac===ccoaaaaaaao.oBMMMMMMMMWBBWWB#%</text>
+<text x="52" y="345.24" textLength="336" lengthAdjust="spacing">8888&amp;88%%OOOOO%#OOOaaaaaao=-aM&amp;accccooaaoaaoo=:a8MMMMMMMMM88####88BB8%</text>
+<text x="47.2" y="353.24" textLength="364.8" lengthAdjust="spacing">8#%%OOOOOOOOOO%O%O#OOaaaaOoc-+MBaoccccccccaoo++oo#MMMMWWMM8##O%OOOOO%%##8&amp;##</text>
+<text x="42.4" y="361.24" textLength="369.6" lengthAdjust="spacing">o%OaaaoaaaaaaOOOOOaaaaaaOO#c+-:&amp;WOooccc=:=++cc+ccoOMMMWBB8888%OOOOaOOOO%%#&amp;OM</text>
+<text x="47.2" y="369.24" textLength="364.8" lengthAdjust="spacing">aaccoooooaaaaOOaaOaaaaaOOOc+=caMBaoocc++=====+ccOaMMMB&amp;B#%OO&amp;&amp;aOaOOaOO%88BOM</text>
+<text x="37.6" y="377.24" textLength="374.4" lengthAdjust="spacing">occOccccoooaaaaaOaaOaaOaOOa&amp;ccccco8ooccccc++=+--=:O%MMMB####OOBBOaOOOOOO8B&amp;BOM</text>
+<text x="32.8" y="385.24" textLength="379.2" lengthAdjust="spacing">aocc#cccccocoaooaOaaOaOOaOaa8=+c=--ooccccccc++=...=O8MMMB%OOOOOM8aa%%OOO8BBB#%M</text>
+<text x="32.8" y="393.24" textLength="374.4" lengthAdjust="spacing">occc8occccoaooooaaaOOaOOOOaO8:==--:-acccccccc=:...+OBMMW&amp;%OOaaOM%aOO&amp;#OO8WMMOB</text>
+<text x="28" y="401.24" textLength="379.2" lengthAdjust="spacing">accccOOocooaaoccooaaOOOOOOaa%&amp;.::-.-:=acccccccc+=caOaa8MM&amp;#OOaaOM%O8BB%OO8WMMaM</text>
+<text x="28" y="409.24" textLength="384" lengthAdjust="spacing">occcoaBocoaOaoocoaaaOOOOOOOO#B-:::..--oOocccc+oaaOOc+o%MM8%OaaaOM%O&amp;WW8OO8WMBOMM</text>
+<text x="28" y="417.24" textLength="384" lengthAdjust="spacing">oocooaMocoa%aoc+coaaaO%OOOOO8&amp;+-:=..-.:%aocc+oaOOa+:oc#MM8%Oaaa8M#8BMM&amp;OO8MM%8MM</text>
+<text x="28" y="425.24" textLength="384" lengthAdjust="spacing">occoaaWOcaO#aoccoooaa%#O#OOO##=--=-.-..c&amp;aocca#Oo==:o+#MM&amp;OOaaOWM&amp;&amp;WWWB8O8MM%BMM</text>
+<text x="28" y="433.24" textLength="384" lengthAdjust="spacing">ocoaaO&amp;Boa%OOocooooaa8##8OOO%%:--=:-:-..a8aca%%c::=-c+#MW&amp;OOaaOMMBBWBWW&amp;%8MM&amp;MMM</text>
+<text x="28" y="441.24" textLength="384" lengthAdjust="spacing">oooaO8BMoO8Oaooooooao#8&amp;8OO8M%c:-=:-:-...BOcaOo=.::-cc#MW8Oaaa%MMBWMWBBW8BMMMMMM</text>
+<text x="28" y="449.24" textLength="384" lengthAdjust="spacing">cooaO&amp;WMaO#Oooooaooaa#8B&amp;#%OBO=--==:::...cOoao+--=-:=c#MW#Oaaa8MMWWWB&amp;BW&amp;MMMMMMM</text>
+<text x="28" y="457.24" textLength="384" lengthAdjust="spacing">ooaOO8MMO#%OoooooaaaaOBWB8%OWO:..==:-=...:aao+:.::--=c#MW#OaaaWMMWWWWWWMMMMMMMMM</text>
+<text x="28" y="465.24" textLength="384" lengthAdjust="spacing">oaaO%&amp;MMa%%OaoooaaOaOOMMWB%OBO:.-==:-:...-oao=..=:.-:c&amp;WW#OaoOMMMWMWMMMMMMMMMMMM</text>
+<text x="28" y="473.24" textLength="384" lengthAdjust="spacing">aaaO8&amp;MWa%OaoooO88%%OOMMMM%OWO:-=+:-:-...:cao:..+:.-:c&amp;WB%aaa%MMMWMWMWMMMMMMMMMM</text>
+</g>
+<g class="info">
+<text x="452" y="83.4" textLength="504" lengthAdjust="spacing"><tspan class="key">pinkesh</tspan><tspan class="txt">@</tspan><tspan class="key">github</tspan><tspan class="dim"> ─────────────────────────────────────────</tspan></text>
+<text x="452" y="110.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Role</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............................. </tspan><tspan class="val">Full-stack developer</tspan></text>
+<text x="452" y="137.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Uptime</tspan><tspan class="txt">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">8 years, 9 months, 13 days</tspan></text>
+<text x="452" y="164.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Host</tspan><tspan class="txt">:</tspan><tspan class="dim"> ........................................ </tspan><tspan class="val">localhost</tspan></text>
+<text x="452" y="191.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Base</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............................................ </tspan><tspan class="val">Earth</tspan></text>
+<text x="452" y="218.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Focus</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............... </tspan><tspan class="val">Web apps, dev tools &amp; playful UIs</tspan></text>
+<text x="452" y="245.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Stack</tspan><tspan class="txt">:</tspan><tspan class="dim"> ........... </tspan><tspan class="val">Next.js · React · Tailwind · Supabase</tspan></text>
+<text x="452" y="272.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Languages</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............ </tspan><tspan class="val">TypeScript · JavaScript · Python</tspan></text>
+<text x="452" y="299.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Contact</tspan><tspan class="txt">:</tspan><tspan class="dim"> ........................ </tspan><tspan class="val">pinkesh-exe.vercel.app</tspan></text>
+<text x="452" y="353.4" textLength="504" lengthAdjust="spacing"><tspan class="dim">─ </tspan><tspan class="key">GitHub Stats</tspan><tspan class="dim"> ─────────────────────────────────────────</tspan></text>
+<text x="452" y="380.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Repos</tspan><tspan class="txt">:</tspan><tspan class="dim"> ................. </tspan><tspan class="val">7</tspan><tspan class="dim"> | </tspan><tspan class="key">Stars</tspan><tspan class="txt">:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">0</tspan></text>
+<text x="452" y="407.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Commits</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............... </tspan><tspan class="val">–</tspan><tspan class="dim"> | </tspan><tspan class="key">Followers</tspan><tspan class="txt">:</tspan><tspan class="dim"> .............. </tspan><tspan class="val">2</tspan></text>
+<rect x="452" y="448.4" width="24" height="16" rx="2" fill="#24292f"/>
+<rect x="479" y="448.4" width="24" height="16" rx="2" fill="#cf222e"/>
+<rect x="506" y="448.4" width="24" height="16" rx="2" fill="#116329"/>
+<rect x="533" y="448.4" width="24" height="16" rx="2" fill="#9a6700"/>
+<rect x="560" y="448.4" width="24" height="16" rx="2" fill="#0969da"/>
+<rect x="587" y="448.4" width="24" height="16" rx="2" fill="#8250df"/>
+<rect x="614" y="448.4" width="24" height="16" rx="2" fill="#1b7c83"/>
+<rect x="641" y="448.4" width="24" height="16" rx="2" fill="#8c959f"/>
+</g>
+</svg>
