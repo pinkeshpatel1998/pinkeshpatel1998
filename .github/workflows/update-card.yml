@@ -1,0 +1,41 @@
+name: Update profile card
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # every day at 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # lets the default GITHUB_TOKEN commit the redrawn SVGs
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Redraw card with live GitHub stats
+        run: python3 update_card.py
+        env:
+          # The default token is enough. Add an optional CARD_TOKEN secret (a
+          # personal token) only if you also want private-repo commits counted.
+          GITHUB_TOKEN: ${{ secrets.CARD_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit the card if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg stats.json README.md
+          if git diff --cached --quiet; then
+            echo "Card unchanged, nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh profile card"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
