@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="984" height="503" viewBox="0 0 984 503" role="img" aria-labelledby="t d">
 <title id="t">pinkesh@github profile card</title>
-<desc id="d">Neofetch-style terminal card for pinkesh: an ASCII-art portrait (head and shoulders) next to profile details. Role: Full-stack developer; Uptime: 8 years, 9 months, 13 days; Host: localhost; Base: Earth; Focus: Web apps, dev tools &amp; playful UIs; Stack: Next.js · React · Tailwind · Supabase; Languages: TypeScript · JavaScript · Python; Contact: pinkesh-exe.vercel.app. GitHub stats: 8 public repos, 0 stars, 18 commits, 2 followers.</desc>
+<desc id="d">Neofetch-style terminal card for pinkesh: an ASCII-art portrait (head and shoulders) next to profile details. Role: Full-stack developer; Uptime: 8 years, 9 months, 14 days; Host: localhost; Base: Earth; Focus: Web apps, dev tools &amp; playful UIs; Stack: Next.js · React · Tailwind · Supabase; Languages: TypeScript · JavaScript · Python; Contact: pinkesh-exe.vercel.app. GitHub stats: 8 public repos, 0 stars, 18 commits, 2 followers.</desc>
 <style>
 text{font-family:Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace;white-space:pre}
 .art{font-size:8px;fill:#424a53}
@@ -70,7 +70,7 @@ text{font-family:Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberat
 <g class="info">
 <text x="452" y="83.4" textLength="504" lengthAdjust="spacing"><tspan class="key">pinkesh</tspan><tspan class="txt">@</tspan><tspan class="key">github</tspan><tspan class="dim"> ─────────────────────────────────────────</tspan></text>
 <text x="452" y="110.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Role</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............................. </tspan><tspan class="val">Full-stack developer</tspan></text>
-<text x="452" y="137.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Uptime</tspan><tspan class="txt">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">8 years, 9 months, 13 days</tspan></text>
+<text x="452" y="137.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Uptime</tspan><tspan class="txt">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">8 years, 9 months, 14 days</tspan></text>
 <text x="452" y="164.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Host</tspan><tspan class="txt">:</tspan><tspan class="dim"> ........................................ </tspan><tspan class="val">localhost</tspan></text>
 <text x="452" y="191.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Base</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............................................ </tspan><tspan class="val">Earth</tspan></text>
 <text x="452" y="218.4" textLength="504" lengthAdjust="spacing"><tspan class="key">Focus</tspan><tspan class="txt">:</tspan><tspan class="dim"> ............... </tspan><tspan class="val">Web apps, dev tools &amp; playful UIs</tspan></text>
@@ -88,6 +88,6 @@ text{font-family:Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberat
 <rect x="587" y="448.4" width="24" height="16" rx="2" fill="#8250df"/>
 <rect x="614" y="448.4" width="24" height="16" rx="2" fill="#1b7c83"/>
 <rect x="641" y="448.4" width="24" height="16" rx="2" fill="#8c959f"/>
-<text class="dim" x="956" y="461.4" text-anchor="end" font-size="12">updated 2026-11-26</text>
+<text class="dim" x="956" y="461.4" text-anchor="end" font-size="12">updated 2026-11-27</text>
 </g>
 </svg>
