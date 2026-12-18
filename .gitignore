@@ -1,6 +1,8 @@
-__pycache__/
-*.pyc
-# never commit source photos or cut-outs
+node_modules/
+profile/data/
+profile/preview.html
+
+# never commit photos: only the 40x40 shade grid (profile/avatar-grid.json) is kept
 *.jpg
 *.jpeg
 *.png

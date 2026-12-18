@@ -1,0 +1,72 @@
+{
+  "username": "pinkeshpatel1998",
+  "name": "PINKESH",
+  "role": "Full stack developer",
+  "location": "Earth",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.16, "y": 0.025, "size": 0.66 }
+  },
+  "about": [
+    { "message": "build: a GitHub profile made of contribution squares", "when": "now" },
+    { "message": "ship: pinkesh.exe, a link page that feels like a tiny game", "when": "Oct 2026" },
+    { "message": "ship: vouch, testimonial walls with one script tag", "when": "Sep 2026" },
+    { "message": "ship: Stillpage, a calm eBook reader in the browser", "when": "Apr 2026" },
+    { "message": "init: joined GitHub", "when": "Feb 2018" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "shadcn/ui", "icon": "shadcnui" },
+    { "name": "Radix UI", "icon": "radixui" },
+    { "name": "Motion", "icon": "motion" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "ESLint", "icon": "eslint" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "vouch",
+      "url": "https://github.com/pinkeshpatel1998/vouch",
+      "description": "Collect text and video testimonials through a link, approve the good ones, and embed a wall with one script tag.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "supabase", "tailwind"]
+    },
+    {
+      "name": "pinkesh.exe",
+      "url": "https://github.com/pinkeshpatel1998/pinkesh.exe",
+      "description": "A personal link page that feels like a tiny game. Built with Next.js, 8bitcn/ui and Motion.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "motion", "8bit"]
+    },
+    {
+      "name": "Stillpage",
+      "url": "https://github.com/pinkeshpatel1998/Stillpage",
+      "description": "A calm, eye-friendly eBook reader that runs entirely in your browser. Drop in a PDF, EPUB or text file and read.",
+      "language": "JavaScript",
+      "tags": ["reader", "no-backend"]
+    },
+    {
+      "name": "Books4u",
+      "url": "https://github.com/pinkeshpatel1998/Books4u",
+      "description": "A 3D bookshelf web app with genre filters and favourites.",
+      "language": "TypeScript",
+      "tags": ["react", "vite", "tailwind"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/pinkeshpatel1998" },
+    { "label": "Website", "icon": "link", "url": "https://pinkesh-exe.vercel.app" },
+    { "label": "Instagram", "icon": "instagram", "url": "" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "Email", "icon": "email", "url": "" }
+  ]
+}
