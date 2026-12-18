@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats (sample data): 500 commits, 40 PRs, 20 issues, 10 stars, 12 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages (sample data): TypeScript 62%, JavaScript 21%, HTML 9%, CSS 8%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats: 21 commits, 2 PRs, 0 issues, 0 stars, 10 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages: TypeScript 62%, JavaScript 15%, CSS 12%, PLpgSQL 4%, Other 7%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="714 contributions in the last year (sample data). Current streak 3 days, longest streak 20 days (Oct 16 – Nov 4, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="418 contributions in the last year. Current streak 17 days, longest streak 17 days (Dec 2 – Dec 18, 2026)."></picture>
 </p>
 
 <p align="center">
